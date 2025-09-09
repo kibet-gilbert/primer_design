@@ -22,10 +22,10 @@ DDX4 (aka **VASA**, sometimes “CVH” for *chicken vasa homolog*) is the class
 Use either source (both work well):
 
 * **NCBI Gene → RefSeq mRNA** (copy FASTA of the principal chicken DDX4 transcript).  
-- [NCBI Gene → RefSeq mRNA](https://www.ncbi.nlm.nih.gov/gene/?term=ddx4+Gallus+gallus)  
+  - [NCBI Gene → RefSeq mRNA](https://www.ncbi.nlm.nih.gov/gene/?term=ddx4+Gallus+gallus)  
 * **Ensembl (Gallus gallus) → DDX4** (download the cDNA sequence + GTF to see exon coordinates).  
-- [Ensembl → Gallus gallus → DDX4](https://www.ensembl.org/Gallus_gallus)  
-![NCBI Gene Database Genomic Regions Transcripts And Products image](data/genomicRegionsTranscriptsAndProducts.png "NCBI Gene Database Genomic Regions Transcripts And Products")
+  - [Ensembl → Gallus gallus → DDX4](https://www.ensembl.org/Gallus_gallus)  
+![NCBI Gene Database Genomic Regions Transcripts And Products image](../data/genomicRegionsTranscriptsAndProducts.png "NCBI Gene Database Genomic Regions Transcripts And Products")
 
 Download the cDNA FASTA sequence of the principal transcript. You’ll use these sequences in the next step with Primer-BLAST / Primer3. For the actual primer-design engines and settings, see below. ([primer3plus.com][3])  
 
